@@ -1,0 +1,10 @@
+#OS files 
+.DS_Store
+Thmbs.db
+
+#Environment variables (API keys)
+.env
+
+#Logs
+*.log
+
